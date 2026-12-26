@@ -1,0 +1,40 @@
+:root {
+
+    font-family: "Inter", sans-serif;
+    color: #f3efff;
+    background: #090b1c;
+
+    --color-bg: #090b1c;
+    --color-purple: #8175c9;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-width: 320px;
+    min-height: 100vh;
+    background : radial-gradient(ellipse at 50% 0%, #19172f 0%, transparent 55%) ,var(--color-bg);
+}
+
+button,textarea,input{
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+a{
+    color: inherit;
+    text-decoration: none;
+}
+
+::selection {
+    background: var(--color-purple);
+    color: white;
+}
+
